@@ -162,12 +162,6 @@ The easiest way to deploy your **Next.js** app is to use the [Vercel Platform](h
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
 
 
----
----
 
-## <img width="30" height="30" src="https://img.icons8.com/dusk/30/apple-notes.png" alt="apple-notes"/> Notes
 
-I appreciate your interest in this Project ⌨️ with ❤️ by [María Eugenia Costa](https://github.com/eugenia1984) 😊 and follow me at [LinkedIn](http://www.linkedin.com/in/maríaeugeniacosta)
-
----
 
